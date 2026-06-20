@@ -3,7 +3,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-SQL_DIR="$ROOT/../tibd/ti-bd_scriptsBasicos_LucasBarboza_190091720"
+SQL_DIR="$ROOT/sql"
 
 FISICO="$SQL_DIR/ti-bd_FISICO_LucasBarboza_190091720.sql"
 POPULA="$SQL_DIR/ti-bd_POPULA_LucasBarboza_190091720.sql"
